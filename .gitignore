@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.egg-info
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment
+.env
+.env.local
+
+# 模型检查点文件 (大文件)
+*.pth
+*.ckpt
+*.pt
+*.bin
+*.model
+
+# 预训练模型
+ALBEF_4M.pth
+
+# 实验结果目录 (包含大文件)
+results*/
+logs*/
+
+# TensorBoard
+events.out.tfevents.*
+
+# 数据集 (太大，不应该在git中)
+datasets/
+!datasets/metadata/
+
+# 临时文件
+*.tmp
+*.log
+temp/
+tmp/
+
+# 数据库文件 (本地使用)
+*.db
+*.sqlite
+*.sqlite3
+
+# 图片文件 (非必要的)
+*.jpg
+*.png
+*.gif
+!figs/
